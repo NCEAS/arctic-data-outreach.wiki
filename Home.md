@@ -1,7 +1,5 @@
 Welcome to the arctic-data-outreach wiki!
 
-Welcome to the arctic-data-outreach wiki!
-
 ## How do we...?:
 * [Advertise trainings](./Advertising-trainings)
 * [Store and access training materials - public](http://training.arcticdata.io/)
