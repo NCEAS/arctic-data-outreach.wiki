@@ -1,5 +1,5 @@
 ##Blurbs
-> About Us
+> ### About Us  
 > The Arctic Data Center is a data archive and portal for data discovery which provides users with tools for data and metadata submission. These tools include the ability to share data provenance and metadata quality checks. We assign a DOI to each published data set.
 >  
 > In addition to data storage, the Arctic Data Center also provides support services to the Arctic research community by providing trainings in data science and management, both of which are critical skills for stewardship of data and other research products preserved at the Arctic Data Center.
