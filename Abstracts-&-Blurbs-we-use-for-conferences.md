@@ -1,18 +1,10 @@
-##Blurbs
+## Blurbs
 > ### About Us  
 > The Arctic Data Center is a data archive and portal for data discovery which provides users with tools for data and metadata submission. These tools include the ability to share data provenance and metadata quality checks. We assign a DOI to each published data set.
 >  
 > In addition to data storage, the Arctic Data Center also provides support services to the Arctic research community by providing trainings in data science and management, both of which are critical skills for stewardship of data and other research products preserved at the Arctic Data Center.
 
-##Abstracts
-### [Arctic Data Management Matters for Research Impact](https://drive.google.com/open?id=1lugLw-IfxPKzh3Ujwy8IhKBTDxr0cG2bThEd3kYgIXI)  
-author: Vanessa Raymond  
-created: 01/2018  
-keywords: overview, Arctic, Arctic Data Center, data management, best practices, doi, metatdata submission, provenance, semantics, research impact  
-intended audience: social science, Arctic researchers  
-submitted to:   
-* 48th Alaskan Anthropological Association annual meeting (2018) 
-
+## Abstracts
 ### [ADC Overview](https://docs.google.com/document/d/1SRyFJMNKxMAtC2WWK2LqpIIwS9dtYFNf5rCn1sYMykg/edit)
 authors: previously existing content, Vanessa Raymond, Amber Budden  
 created: 01/2018  
@@ -20,3 +12,11 @@ keywords: overview, Arctic, Arctic Data Center, data management, data management
 intended audience: General, Arctic research community  
 submitted to:  
 * Open Science Conference at POLAR2018 (2018)  
+
+### [Arctic Data Management Matters for Research Impact](https://drive.google.com/open?id=1lugLw-IfxPKzh3Ujwy8IhKBTDxr0cG2bThEd3kYgIXI)  
+author: Vanessa Raymond  
+created: 01/2018  
+keywords: overview, Arctic, Arctic Data Center, data management, best practices, doi, metatdata submission, provenance, semantics, research impact  
+intended audience: social science, Arctic researchers  
+submitted to:   
+* 48th Alaskan Anthropological Association annual meeting (2018) 
