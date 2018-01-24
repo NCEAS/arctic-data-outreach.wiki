@@ -13,7 +13,7 @@
 (TBA)  
   
 ## Promote training on NCEAS website:
-> If you are coordinating a data science training opportunity that is open to any relevant person (ie. not closed  or organized for a specific group) and it falls under the NCEAS umbrella, here's what to do:
+If you are coordinating a data science training opportunity that is open to any relevant person (ie. not closed  or organized for a specific group) and it falls under the NCEAS umbrella, here's what to do:
 1. **Email NCEAS Communications Officer the event details**, at a minimum: 1) when, 2) where, 3) a description including who the event is geared toward, 4) link to register, apply or see more info, 5) whether there is a cost involved, and 6) any relevant partners we need to mention.
 2. NCEAS Communications Officer or communications intern will add it to our training page, under "Upcoming Open Trainings."
 3. If appropriate, we can create a whole new separate page to house the training's information. Otherwise, I will likely provide just a short description and then link to the relevant external page on DataONE, ADC, or OHI with more info.
