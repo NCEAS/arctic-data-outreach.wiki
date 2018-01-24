@@ -6,6 +6,7 @@ Welcome to the arctic-data-outreach wiki!
 * [Store and access training materials - internal](https://github.com/NCEAS/arctic-data-training)
 * Access social media accounts
 * Access support accounts
+* [Query the ADC](./queries)
 
 Where can I find...?
 * [Abstracts and blurbs we use for conferences](./Abstracts-&-Blurbs-we-use-for-conferences)
