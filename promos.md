@@ -7,4 +7,5 @@ Getting setup:
 
 Existing materials:
 * [Arctic Data Center branding](https://github.nceas.ucsb.edu/NCEAS/nceas-design/tree/master/ArcticData)
+This github repository was created and populated by Lauren Walker and includes logo, font, colors, and website design components.
 
