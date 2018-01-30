@@ -4,8 +4,8 @@
 >  
 > In addition to data storage, the Arctic Data Center also provides support services to the Arctic research community by providing trainings in data science and management, both of which are critical skills for stewardship of data and other research products preserved at the Arctic Data Center.
 
-### About Us - For Graduate Students
-> The NSF Arctic Data Center is a data archive and portal for the discovery of Arctic data. In support of data management best practices, the Arctic Data Center also provides support services to the Arctic research community including workshops in data science and data management, and six-month long data science fellowships.
+>### About Us - For Graduate Students
+> The NSF Arctic Data Center is a data archive and portal for the discovery of Arctic data. In the interest of data management best practices, the Arctic Data Center also provides support services to the Arctic research community including workshops in data science and data management, and six-month long data science fellowships.
 
 ## Abstracts
 ### [ADC Overview](https://docs.google.com/document/d/1SRyFJMNKxMAtC2WWK2LqpIIwS9dtYFNf5rCn1sYMykg/edit)
