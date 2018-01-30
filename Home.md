@@ -4,7 +4,7 @@ Welcome to the arctic-data-outreach wiki!
 * [Advertise trainings](./Advertising-trainings)
 * [Store and access training materials - public](http://training.arcticdata.io/)
 * [Store and access training materials - internal](https://github.com/NCEAS/arctic-data-training)
-* Access social media accounts
+* [Access social media accounts](./social)
 * Access support accounts
 * [Query the ADC](./queries)
 
