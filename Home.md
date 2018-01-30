@@ -8,6 +8,7 @@ Welcome to the arctic-data-outreach wiki!
 * [Access social media accounts](./social)
 * Access support accounts
 * [Query the ADC](./queries)
+* Submit quarterly and annual reports?
 
 Where can I find...?
 * [Abstracts and blurbs we use for conferences](./Abstracts-&-Blurbs-we-use-for-conferences)
