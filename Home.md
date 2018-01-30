@@ -2,7 +2,7 @@ Welcome to the arctic-data-outreach wiki!
 
 ## How do we...?:
 * [Advertise trainings](./Advertising-trainings)
-* Create promotional materials (./promos)
+* [Create promotional materials] (./promos)
 * [Store and access training materials - public](http://training.arcticdata.io/)
 * [Store and access training materials - internal](https://github.com/NCEAS/arctic-data-training)
 * [Access social media accounts](./social)
