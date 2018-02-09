@@ -2,7 +2,7 @@
 > Q1 February - April  
 > Q2 May - July  
 > Q3 August - October  
-> **NB: The Q3 report is not submitted. In its place the annual report is submitted**, covering the time period from Q1 to end of Q4 of the applicable year. Yes, it's weird.  
+>> **NB: The Q3 report is not submitted. In its place the annual report is submitted**, covering the time period from Q1 to end of Q4 of the applicable year. Yes, it's weird.  
 > Q4 November - January 
  
 * Reports are submitted through Research.gov, but a user id is required for this. PIs and co-PIs have these.   
