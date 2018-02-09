@@ -12,6 +12,7 @@ Welcome to the arctic-data-outreach wiki!
 
 ## Where can I find...?
 * [Abstracts and blurbs we use for conferences](./Abstracts-&-Blurbs-we-use-for-conferences)
+* [A detailed description of EML](https://knb.ecoinformatics.org/#external//emlparser/docs/eml-2.1.1/./index.html)
 
 
 
