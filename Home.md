@@ -31,6 +31,9 @@ Welcome to the arctic-data-outreach wiki!
 * [CSS cheatsheet](https://websitesetup.org/css3-cheat-sheet/)
 * [HTML cheatsheet](https://www.hostinger.com/tutorials/html-cheat-sheet)
 
+### Building Requirements
+* [Creating user stories](http://codesqueeze.com/the-easy-way-to-writing-good-user-stories/)
+
 
 
 
