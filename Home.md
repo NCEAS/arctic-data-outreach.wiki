@@ -15,5 +15,21 @@ Welcome to the arctic-data-outreach wiki!
 * [Abstracts and blurbs we use for conferences](./Abstracts-&-Blurbs-we-use-for-conferences)
 * [A detailed description of EML](https://knb.ecoinformatics.org/#external//emlparser/docs/eml-2.1.1/./index.html)
 
+## Cheatsheets
+### Github
+* [First time configuring github](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup)
+* [Github flow cheatsheet](https://guides.github.com/introduction/flow/)
+
+### Markdown
+* [Markdown cheatsheet (also includes Github-flavored markdown cheatsheet)](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
+
+### VI
+* [vi cheatsheet](http://www.atmos.albany.edu/daes/atmclasses/atm350/vi_cheat_sheet.pdf)
+
+### Web
+* [CSS cheatsheet](https://websitesetup.org/css3-cheat-sheet/)
+* [HTML cheatsheet](https://www.hostinger.com/tutorials/html-cheat-sheet)
+
+
 
 
