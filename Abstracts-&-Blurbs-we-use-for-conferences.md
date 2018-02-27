@@ -23,3 +23,9 @@ keywords: overview, Arctic, Arctic Data Center, data management, best practices,
 intended audience: social science, Arctic researchers  
 submitted to:   
 * 48th Alaskan Anthropological Association annual meeting (2018) 
+
+### [Science Conf Poster Abstract](https://docs.google.com/document/d/1R5PlnLtsB0zyQ-PiPLhWTSpIXbQ0WB57OVnedKaMM0c/edit)
+author: Kathryn Meyer
+created: 02/2018
+key words: Arctic Data Center, data management, support, tools, doi, 
+intended audience: Arctic researchers, Arctic research community 
