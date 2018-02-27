@@ -24,7 +24,7 @@ Welcome to the arctic-data-outreach wiki!
 * [Markdown cheatsheet (also includes Github-flavored markdown cheatsheet)](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
 * [R Markdown](https://www.rstudio.com/wp-content/uploads/2016/03/rmarkdown-cheatsheet-2.0.pdf)
 
-### VI
+### Text Editors
 * [vi cheatsheet](http://www.atmos.albany.edu/daes/atmclasses/atm350/vi_cheat_sheet.pdf)
 
 ### Web
