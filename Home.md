@@ -33,6 +33,7 @@ Welcome to the arctic-data-outreach wiki!
 
 ### Building Requirements
 * [Creating user stories](http://codesqueeze.com/the-easy-way-to-writing-good-user-stories/)
+* [User story vs. us case](https://www.visual-paradigm.com/guide/agile-software-development/user-story-vs-use-case/)
 
 
 
