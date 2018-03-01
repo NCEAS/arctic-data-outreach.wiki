@@ -36,7 +36,7 @@ Welcome to the arctic-data-outreach wiki!
 * [User story vs. us case](https://www.visual-paradigm.com/guide/agile-software-development/user-story-vs-use-case/)
 
 ### SSH
-* [SSH on a Mac](http://accc.uic.edu/answer/how-do-i-use-ssh-and-sftp-mac-os-x)
+* [SSH on a Mac]
 
 
 
