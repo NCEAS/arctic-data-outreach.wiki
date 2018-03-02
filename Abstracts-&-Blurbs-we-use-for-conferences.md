@@ -24,6 +24,14 @@ intended audience: social science, Arctic researchers
 submitted to:   
 * 48th Alaskan Anthropological Association annual meeting (2018) 
 
+### [How to Leave a Trail (a.k.a. Effective Data Preservation)](https://docs.google.com/document/d/1NuWbPEGJSXB1HUqqf33abEvSuJRzQ6luwU2Hg5HJfYw/edit)  
+author: Vanessa Raymond  
+created: 01/2018  
+keywords: inspire talk, data preservation, fairy tales, best practices  
+intended audience: general research community  
+submitted to:
+* ESA Inspire (2018)
+
 ### [Science Conf Poster Abstract](https://docs.google.com/document/d/1R5PlnLtsB0zyQ-PiPLhWTSpIXbQ0WB57OVnedKaMM0c/edit)
 author: Kathryn Meyer
 created: 02/2018
