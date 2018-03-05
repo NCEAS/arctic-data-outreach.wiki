@@ -19,7 +19,8 @@ Welcome to the arctic-data-outreach wiki!
 ## Cheatsheets
 ### Github
 * [First time configuring github](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup)
-* [Github flow cheatsheet](https://guides.github.com/introduction/flow/)
+* [Github flow](https://guides.github.com/introduction/flow/)
+* [Git with Commandline](http://dont-be-afraid-to-commit.readthedocs.io/en/latest/git/commandlinegit.html)
 
 ### Markdown
 * [Markdown cheatsheet (also includes Github-flavored markdown cheatsheet)](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
