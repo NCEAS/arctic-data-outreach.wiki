@@ -17,6 +17,9 @@ Welcome to the arctic-data-outreach wiki!
 * [A detailed description of EML](https://knb.ecoinformatics.org/#external//emlparser/docs/eml-2.1.1/./index.html)
 
 ## Cheatsheets
+### Slack
+* [Formatting text in slack](https://get.slack.help/hc/en-us/articles/202288908-Format-your-messages)
+
 ### Github
 * [First time configuring github](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup)
 * [Github flow](https://guides.github.com/introduction/flow/)
