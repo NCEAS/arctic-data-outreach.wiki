@@ -1,3 +1,18 @@
+## Press Releases
+Components:
+400 - 800 words max
+> PRESS RELEASE  
+> Headline  
+> Dateline  
+> Introduction  
+> Body  
+> Boilerplate  
+> Close  
+> Media Contact Information   
+> ###  
+
+
+## Design / Layout
 Getting setup:
 * Ask Thomas (NCEAS IT Support person) for a license to the Adobe suite
 * If you're not familiar with these programs, some quick tutorials to help you learn some basics:   
