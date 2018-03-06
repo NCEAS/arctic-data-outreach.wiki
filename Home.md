@@ -22,6 +22,7 @@ Welcome to the arctic-data-outreach wiki!
 
 ### Github
 * [First time configuring github](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup)
+* [PLOS "Ten Simple Rules for Taking Advantage of Git and GitHub"](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004947)
 * [Github flow](https://guides.github.com/introduction/flow/)
 * [Git with Commandline](http://dont-be-afraid-to-commit.readthedocs.io/en/latest/git/commandlinegit.html)
 
