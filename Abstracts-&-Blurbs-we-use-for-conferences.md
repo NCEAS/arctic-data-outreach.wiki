@@ -37,3 +37,11 @@ author: Kathryn Meyer
 created: 02/2018
 key words: Arctic Data Center, data management, support, tools, doi, 
 intended audience: Arctic researchers, Arctic research community 
+
+### [Get Meta for Major Impact: How Quality Metadata Will Save Us All](https://docs.google.com/document/d/14uax9Pb5CURjqahBIn9f-7dBuYDiIylErdxgPt2_5kQ/edit)  
+author: Vanessa Raymond  
+created: 03/2018   
+keywords: Arctic Data Center, data management, metadata, research impact  
+intended audience: general Arctic research community  
+submitted to:
+* APECS online conference 2018  
