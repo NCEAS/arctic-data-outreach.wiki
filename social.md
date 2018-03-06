@@ -3,8 +3,8 @@
 At time of writing Amber, Kathryn and Vanessa have the password to that account
 
 ## Website
-Login page:  
-https://arcticdata.io/wp-login.php . 
+Login page: https://arcticdata.io/wp-login.php  
+[How-to-guide](https://docs.google.com/document/d/1xAQwbvm-sEWxYWIq3fZQWAansyLQ8DNFcusxHcWg5Sk/edit) for updating the arcticdata.io wordpress instance
 
 ## Webinars
 We use zoom. UCSB guidance for working with Zoom is here: https://ucsb.zoom.us/  
