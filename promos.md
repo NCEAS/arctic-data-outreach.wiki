@@ -6,6 +6,7 @@ Getting setup:
 [Photoshop Tutorials](https://helpx.adobe.com/photoshop/tutorials.html)
 
 Existing materials:
-* [Arctic Data Center branding](https://github.nceas.ucsb.edu/NCEAS/nceas-design/tree/master/ArcticData)
+* [Arctic Data Center branding - git repo](https://github.nceas.ucsb.edu/NCEAS/nceas-design/tree/master/ArcticData)
 This github repository was created and populated by Lauren Walker and includes logo, font, colors, and website design components.
-
+* [Arctic Data Center options - git repo](https://github.com/NCEAS/arcticoptions)
+* [Arctic Data Center printables - g'drive](https://drive.google.com/drive/u/1/folders/0B_TUemdsPIhIbVZVRmktQVRVc1E)
