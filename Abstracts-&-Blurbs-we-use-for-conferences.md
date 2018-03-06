@@ -1,4 +1,8 @@
 ## Blurbs
+
+> ### Funding Acknowledgement  
+> This material is based upon work supported by the National Science Foundation under [NSF Award Number 1546024](http://www.nsf.gov/awardsearch/showAward?AWD_ID=1546024)  
+
 > ### About Us - General
 > The Arctic Data Center is a data archive and portal for data discovery which provides users with tools for data and metadata submission. These tools include the ability to share data provenance and metadata quality checks. We assign a DOI to each published data set.
 >  
