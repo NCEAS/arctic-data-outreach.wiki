@@ -25,3 +25,4 @@ Existing materials:
 This github repository was created and populated by Lauren Walker and includes logo, font, colors, and website design components.
 * [Arctic Data Center options - git repo](https://github.com/NCEAS/arcticoptions)
 * [Arctic Data Center printables - g'drive](https://drive.google.com/drive/u/1/folders/0B_TUemdsPIhIbVZVRmktQVRVc1E)
+* [NCEAS Design](https://github.nceas.ucsb.edu/NCEAS/nceas-design)
