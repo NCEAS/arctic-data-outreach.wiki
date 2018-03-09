@@ -42,10 +42,10 @@ created: 02/2018
 key words: Arctic Data Center, data management, support, tools, doi, 
 intended audience: Arctic researchers, Arctic research community 
 
-### [Get Meta for Major Impact: How Quality Metadata Will Save Us All](https://docs.google.com/document/d/14uax9Pb5CURjqahBIn9f-7dBuYDiIylErdxgPt2_5kQ/edit)  
-author: Vanessa Raymond  
+### [Maximizing Impact: The Case for Metadata](https://docs.google.com/document/d/14uax9Pb5CURjqahBIn9f-7dBuYDiIylErdxgPt2_5kQ/edit)  
+author: Vanessa Raymond, Amber Budden, Matt Jones  
 created: 03/2018   
-keywords: Arctic Data Center, data management, metadata, research impact  
+keywords: Arctic Data Center, data management, data provenance, metadata, research impact  
 intended audience: general Arctic research community  
 submitted to:
 * APECS online conference 2018  
