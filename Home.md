@@ -8,6 +8,7 @@ Welcome to the arctic-data-outreach wiki!
 * [Access social media accounts](./social)
 * [Track analytics](./analytics)
 * [Showcase PIs and Datasets](./community)
+* [Publicize calls for proposals](https://arcticdata.io/proposals/)
 * Access support accounts
 * [Query the ADC](./queries)
 * [Submit quarterly and annual reports?](./reporting)
