@@ -46,5 +46,9 @@ Welcome to the arctic-data-outreach wiki!
 ### SSH
 * [SSH on a Mac](https://linuxacademy.com/blog/linux/ssh-and-scp-howto-tips-tricks/)
 
+### User Experience text and layout
+* [Microsoft Developer Network's Style and Tone](https://msdn.microsoft.com/en-us/library/dn742478.aspx)
+* [Microsoft Developer Network's User Interface Text](https://msdn.microsoft.com/en-us/library/dn742478.aspx)
+
 
 
