@@ -51,5 +51,6 @@ Welcome to the arctic-data-outreach wiki!
 * [Microsoft Developer Network's User Interface Text](https://msdn.microsoft.com/en-us/library/dn742478.aspx)
 * [7 Tips to Craft Compelling Call-to-action Copy](http://www.keepitusable.com/blog/?tag=cta)
 * [Salesforce Style Guide for Documentation and User Interface Text](https://resources.docs.salesforce.com/206/latest/en-us/sfdc/pdf/salesforce_pubs_style_guide.pdf)
+* [Elementary.io's Human Interface Guide - Text](https://elementary.io/docs/human-interface-guidelines#text)
 
 
