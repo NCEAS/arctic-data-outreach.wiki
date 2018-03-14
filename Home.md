@@ -13,6 +13,8 @@ Welcome to the arctic-data-outreach wiki!
 * [Query the ADC](./queries)
 * [Submit quarterly and annual reports?](./reporting)
 * [Book Travel](https://www.sbtravel.com/nceas/)
+* [Use social media while at conferences](./conftweets)
+
 
 ## Where can I find...?
 * [Abstracts and blurbs we use for conferences](./Abstracts-&-Blurbs-we-use-for-conferences)
