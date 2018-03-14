@@ -16,7 +16,7 @@
 * Create application
 * Create page on arcticdata.io/training/ and link to stand-alone page for event: arcticdata.io/training/[traingingname]
 arcticdata.io/training/[traingingname] should link to the application form
-* ***Blast out this page: arcticdata.io/training/ *** to drive traffic to site and allow users to poke around and see what else we have offered in terms of trainings, as well as general discovery
+* **Blast out this page: arcticdata.io/training/** to drive traffic to site and allow users to poke around and see what else we have offered in terms of trainings, as well as general discovery
 
   
 ## Promote training on NCEAS website:
