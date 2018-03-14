@@ -2,7 +2,9 @@
 _tweeting at conferences is the new breathing at conferences_
 
 ## General ADC twitter guidelines
-
+pictures are good  
+preferred hashtags: #arctic #data  
+preferred @'ing: @[theconference]
 
 
 ## How do we organize our tweeting while at conferences?
