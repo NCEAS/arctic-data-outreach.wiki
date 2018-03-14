@@ -11,6 +11,13 @@
 
 ### For a training with registered attendance
 (TBA)  
+
+### For a training with an application process
+* Create application
+* Create page on arcticdata.io/training/ and link to stand-alone page for event: arcticdata.io/training/[traingingname]
+arcticdata.io/training/[traingingname] should link to the application form
+* ***Blast out this page: arcticdata.io/training/ *** to drive traffic to site and allow users to poke around and see what else we have offered in terms of trainings, as well as general discovery
+
   
 ## Promote training on NCEAS website:
 If you are coordinating a data science training opportunity that is open to any relevant person (ie. not closed  or organized for a specific group) and it falls under the NCEAS umbrella, here's what to do:
