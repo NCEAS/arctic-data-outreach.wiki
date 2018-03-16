@@ -55,4 +55,6 @@ Welcome to the arctic-data-outreach wiki!
 * [Salesforce Style Guide for Documentation and User Interface Text](https://resources.docs.salesforce.com/206/latest/en-us/sfdc/pdf/salesforce_pubs_style_guide.pdf)
 * [Elementary.io's Human Interface Guide - Text](https://elementary.io/docs/human-interface-guidelines#text)
 
+### Make the most out of a conference?
+* [LSE's Checklist: How to make the most of an academic conference](http://blogs.lse.ac.uk/impactofsocialsciences/2018/03/16/how-to-make-the-most-of-an-academic-conference-a-checklist-for-before-during-and-after-the-meeting/)
 
