@@ -49,3 +49,11 @@ keywords: Arctic Data Center, data management, data provenance, metadata, resear
 intended audience: general Arctic research community  
 submitted to:
 * APECS online conference 2018  
+* (modified) for 48th IAW 2018
+
+### [Data at the heart of synthesis science for pan-Arctic observations](https://docs.google.com/document/d/19NRpu_7HDPnshYZ92cIlig5NRw5z63hHOfX9Mfy3eEc/edit)
+author: Vanessa Raymond (paraphrased and re-work of the [Permafrost Carbon Synthesis Working Group](https://arcticdata.io/reconciling-historical-and-contemporary-trends-in-terrestrial-carbon-exchange-of-the-northern-permafrost-zone/))  
+created: 03/2018  
+keywords: carbon, flux, permafrost, synthesis, working group, data, pan-Arctic, Arctic Data Center  
+submitted to:  
+* AOS 2018 (part of POLAR2018)  
