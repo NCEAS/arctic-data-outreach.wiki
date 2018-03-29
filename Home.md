@@ -1,6 +1,8 @@
 Welcome to the arctic-data-outreach wiki!
 
 ## How do we...?:
+* Identify our institution  
+> NSF Arctic Data Center, National Center for Ecological Analysis and Synthesis (NCEAS),  University of California, Santa Barbara
 * [Advertise trainings](./Advertising-trainings)
 * [Create promotional materials](./promos)
 * [Store and access training materials - public](http://training.arcticdata.io/)
